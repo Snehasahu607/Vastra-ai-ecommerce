@@ -1,6 +1,6 @@
 import React,{useEffect,useMemo,useState}from'react';
 import{ShoppingBag,Search,Mic,MessageCircle,X,Plus,Minus}from'lucide-react';
-const API='http://localhost:5000/api';
+const API='http://vastra-ai-ecommerce.onrender.com/api';
 export default function App(){
  const[products,setProducts]=useState([]),[query,setQuery]=useState(''),[category,setCategory]=useState('All'),[cart,setCart]=useState([]),[chat,setChat]=useState(false),[messages,setMessages]=useState([{from:'bot',text:'Hi! I am Vastra Assistant. Ask me for dresses, shoes, ethnic wear or budget options.'}]),[msg,setMsg]=useState('');
  useEffect(()=>{fetch(API+'/products').then(r=>r.json()).then(setProducts).catch(()=>{})},[]);
